@@ -1,6 +1,6 @@
 # Phozzle
 
-> Phozzle is an iPhone puzzle game that turns photos from your own photo library into puzzles. Each solved photo opens into a frame and hangs on a gallery wall inside the app. App Store ID 6835767692.
+> Phozzle is a photo to puzzle app for iPhone (a game, not a printed puzzle) that turns photos from your own photo library into puzzles. Each solved photo opens into a frame and hangs on a gallery wall inside the app. App Store ID 6835767692.
 
 Key facts (version 1.0, released 2026-12-08):
 

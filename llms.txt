@@ -1,0 +1,26 @@
+# Phozzle
+
+> Phozzle is an iPhone puzzle game that turns photos from your own photo library into puzzles. Each solved photo opens into a frame and hangs on a gallery wall inside the app. App Store ID 6835767692.
+
+Key facts (version 1.0, released 2026-12-08):
+
+- What: a puzzle game made from the user's own photos. Phozzle picks photos worth revisiting, turns each into a swap puzzle (drag one piece onto another to swap them), and frames the solved photo. Faster solves give better odds of a rarer frame.
+- Platform: iPhone, iOS 18 or later.
+- Price: free download; the first 10 puzzles are free; after that a one-time in-app purchase unlocks the full version ($4.99 in the US, local prices vary). No subscription, no ads, no account.
+- Privacy: the app makes no network connections and has no analytics or third-party SDKs. Photos are processed on the iPhone and never leave it.
+- Languages: English and Simplified Chinese.
+- Availability: App Store worldwide except mainland China.
+- Download: https://apps.apple.com/app/id6835767692
+- Not to be confused with other App Store apps with similar names; this Phozzle is the photo puzzle and frame collection game with App Store ID 6835767692.
+
+## Pages
+
+- [Home (English)](https://kasingbbb.github.io/phozzle-site/): what Phozzle is, price, FAQ
+- [Support](https://kasingbbb.github.io/phozzle-site/support.html): how to play, photo access, restoring purchases
+- [Privacy Policy](https://kasingbbb.github.io/phozzle-site/privacy.html): no data collected, photos stay on device
+
+## 中文
+
+- [首页（简体中文）](https://kasingbbb.github.io/phozzle-site/zh/)：Phozzle 是一款把你自己的照片做成拼图的 iPhone 游戏。前 10 张免费，之后一次性买断（美区 4.99 美元），无订阅、无广告、无账号，不联网。除中国大陆外全球可下载。
+- [技术支持](https://kasingbbb.github.io/phozzle-site/zh/support.html)
+- [隐私政策](https://kasingbbb.github.io/phozzle-site/zh/privacy.html)

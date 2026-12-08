@@ -5,3 +5,4 @@ main{max-width:680px;margin:0 auto;padding:40px 16px 64px}
 h1{font-size:30px;margin:0 0 4px}h2{font-size:20px;margin:32px 0 8px}
 .muted{color:var(--muted);font-size:15px}a{color:var(--accent)}
 nav{font-size:15px;margin-bottom:32px}nav a{margin-right:16px}
+.dl{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}

@@ -15,12 +15,12 @@ Key facts (version 1.0, released 2026-12-08):
 
 ## Pages
 
-- [Home (English)](https://kasingbbb.github.io/phozzle-site/): what Phozzle is, price, FAQ
-- [Support](https://kasingbbb.github.io/phozzle-site/support.html): how to play, photo access, restoring purchases
-- [Privacy Policy](https://kasingbbb.github.io/phozzle-site/privacy.html): no data collected, photos stay on device
+- [Home (English)](https://phozzle.notecapt.com/): what Phozzle is, price, FAQ
+- [Support](https://phozzle.notecapt.com/support.html): how to play, photo access, restoring purchases
+- [Privacy Policy](https://phozzle.notecapt.com/privacy.html): no data collected, photos stay on device
 
 ## 中文
 
-- [首页（简体中文）](https://kasingbbb.github.io/phozzle-site/zh/)：Phozzle 是一款把你自己的照片做成拼图的 iPhone 游戏。前 10 张免费，之后一次性买断（美区 4.99 美元），无订阅、无广告、无账号，不联网。除中国大陆外全球可下载。
-- [技术支持](https://kasingbbb.github.io/phozzle-site/zh/support.html)
-- [隐私政策](https://kasingbbb.github.io/phozzle-site/zh/privacy.html)
+- [首页（简体中文）](https://phozzle.notecapt.com/zh/)：Phozzle 是一款把你自己的照片做成拼图的 iPhone 游戏。前 10 张免费，之后一次性买断（美区 4.99 美元），无订阅、无广告、无账号，不联网。除中国大陆外全球可下载。
+- [技术支持](https://phozzle.notecapt.com/zh/support.html)
+- [隐私政策](https://phozzle.notecapt.com/zh/privacy.html)

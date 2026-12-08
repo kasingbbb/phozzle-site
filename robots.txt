@@ -35,4 +35,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://kasingbbb.github.io/phozzle-site/sitemap.xml
+Sitemap: https://phozzle.notecapt.com/sitemap.xml

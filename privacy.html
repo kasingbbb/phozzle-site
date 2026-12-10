@@ -11,7 +11,7 @@
 <p>The first 10 puzzles are free. The full version is a one-time in-app purchase processed entirely by Apple through the App Store. Phozzle never sees your payment details; it only receives confirmation from Apple that the purchase is active on your device.</p>
 <p>To keep the free count accurate after reinstalling, Phozzle stores a single number (how many puzzles you have solved) in your iPhone's keychain. It contains nothing else and never leaves your device.</p>
 <h2 id="ai-captions">Optional AI captions (Phozzle 1.1 and later)</h2>
-<p>When you open an Epic or Legendary frame, Phozzle can ask an AI to write a playful one-line caption for that photo. The first time, Phozzle asks you before doing anything. If you decline, Phozzle never connects.</p>
+<p>When you open an Epic or Legendary frame, Phozzle can ask an AI to write a playful one-line caption for that photo. The first time, Phozzle asks you before doing anything. If you decline, Phozzle never sends your photos anywhere.</p>
 <p>If you agree, for each Epic or Legendary frame Phozzle sends, directly from your iPhone to <b>DeepSeek</b> (api.deepseek.com) over an encrypted connection:</p>
 <ul>
 <li>one small copy of the framed photo (at most 512 pixels on its longest side), re-drawn so that it carries no location, camera or other metadata;</li>
@@ -20,8 +20,10 @@
 <p>Nothing is sent through our servers, and we receive nothing. DeepSeek returns one line of text, which Phozzle keeps only on your iPhone, next to that photo. DeepSeek processes the request under its own privacy policy, published at deepseek.com. No account, name, device identifier or other personal information is sent; as with any internet connection, DeepSeek can see the network (IP) address the request comes from.</p>
 <p>With captions on, Phozzle also shows where a photo was taken. The location comes from the photo's own metadata on your iPhone; to turn it into a city name, Phozzle asks Apple's map service (Apple's privacy policy applies). The location is never sent to DeepSeek.</p>
 <p>You can turn AI captions off at any time with the switch at the top right of the Gallery. Turning them off stops all future requests; captions already written stay on your iPhone until you delete Phozzle.</p>
+<h2>App updates without a download (Phozzle 1.1.2 and later)</h2>
+<p>To fix wording or improve AI captions without a full App Store update, Phozzle occasionally (at most every few hours, when you open it) downloads one small public settings file from <b>kasingbbb.github.io</b> (GitHub Pages). The request carries no photos, no account, no identifiers and no information about you or your device. The file is digitally signed; Phozzle ignores it unless the signature matches, and it can only change some on-screen text and how AI captions are written. Like any website, GitHub may see your IP address when the file is downloaded; we do not receive it.</p>
 <h2>No tracking</h2>
-<p>Apart from the optional AI captions above and Apple's own App Store purchase handling, Phozzle makes no network connections: no account, no ads, no analytics and no third-party SDKs. It does not track you across apps or websites.</p>
+<p>Apart from the optional AI captions above, the settings file described above and Apple's own App Store purchase handling, Phozzle makes no internet connections: no account, no ads, no analytics and no third-party SDKs. It does not track you across apps or websites.</p>
 <h2>Children</h2>
 <p>Phozzle collects no data from anyone, including children. AI captions are off unless they are turned on in the app.</p>
 <h2>Changes</h2>

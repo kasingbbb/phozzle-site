@@ -4,8 +4,8 @@
 (function () {
   var IDS = {
     metaPixel: "",        // Meta Pixel ID, digits only, e.g. "1234567890123456"
-    googleAds: "",        // Google Ads tag, e.g. "AW-1234567890"
-    googleAdsLabel: "",   // conversion label of the "App Store click" conversion, e.g. "AbC-D_efG-h12345"
+    googleAds: "AW-18630450283",      // Google Ads tag, e.g. "AW-1234567890"
+    googleAdsLabel: "98riCMCZ08odEOu42LNF",   // conversion label of the "App Store click" conversion, e.g. "AbC-D_efG-h12345"
     ga4: "G-PY0KFPVMG2",            // GA4 measurement ID, e.g. "G-ABCDE12345"
     tiktok: ""            // TikTok Pixel ID, e.g. "C1ABCDEFG2HIJKL3MNO"
   };
